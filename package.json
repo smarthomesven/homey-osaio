@@ -7,7 +7,7 @@
     "@types/homey": "npm:homey-apps-sdk-v3-types@^1.8.4"
   },
   "dependencies": {
-    "axios": "^1.22.0",
-    "ws": "^8.23.2"
+    "axios": "^1.23.0",
+    "ws": "^8.23.4"
   }
 }
